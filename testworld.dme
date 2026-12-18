@@ -1,0 +1,32 @@
+// DM Environment file for testworld.dme.
+// All manual changes should be made outside the BEGIN_ and END_ blocks.
+// New source code should be placed in .dm files: choose File/New --> Code File.
+
+// BEGIN_INTERNALS
+/*
+FILE: 
+*/
+// END_INTERNALS
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+// END_FILE_DIR
+
+// BEGIN_PREFERENCES
+// END_PREFERENCES
+
+// BEGIN_INCLUDE
+#include "admin.dm"
+#include "game save code.dm"
+#include "gangster test.dm"
+#include "guildsystem.dm"
+#include "Icons.dm"
+#include "npc enemies.dm"
+#include "NPCs.dm"
+#include "objs.dm"
+#include "playerstats.dm"
+#include "stats.dm"
+#include "testworld.dm"
+#include "verbs.dm"
+#include "testworld.dmp"
+// END_INCLUDE
+
