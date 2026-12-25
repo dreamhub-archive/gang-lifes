@@ -19,7 +19,7 @@ The environment still opens from `testworld.dme`, the name it was prototyped und
 | **Contents** | 12 source files · 1 map · 23 icon sheets |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/gang-lifes
+https://atomixentertainment.org/gang-lifes
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
